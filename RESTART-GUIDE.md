@@ -86,3 +86,37 @@ pytest                                                 # 156 项离线单测
 | 改了语料但答案没变 | 忘了重建索引：`python -m liverag ingest` |
 | `pytest` 想联网 | 不需要：测试走 `FakeEmbeddings` / `FakeVision` 假件，0 网络 0 额度 |
 | 多模态评测分数很高但怀疑识图 | 默认是 **replay**（回放参考答案，只验证接线）；要评估识图须 `eval --multimodal --image-live` |
+
+---
+
+## 6. 发布到 GitHub（可选）
+
+本项目根已是一个**独立的 Git 仓库**（`git init` 于本目录，`.git/` 只管这一个项目）。用 `gh` CLI 发布（首次需 `gh auth login`）。
+
+**首次发布：本地 → 远端**
+
+```bash
+cd <本项目根>
+git add . && git commit -m "feat: multimodal RAG over TikTok LIVE knowledge base"
+gh repo create <仓库名> --public --source=. --push   # 建仓库 + 自动设为 origin + 推送当前分支
+```
+
+**日常更新**
+
+```bash
+git add <改动文件> && git commit -m "..."
+git push
+```
+
+**要点**
+
+- 仓库名只由 `gh repo create` 的**第一个参数**决定，本地文件夹叫什么**不影响**；想建到组织下用 `<org>/<仓库名>`。
+- `.env` / `index_cache/` / `__pycache__/` / `.pytest_cache/` / `.venv/` / `.ipynb_checkpoints/` 均已被 `.gitignore` 忽略，**不会误传**；提交前可用 `git status --short` 复核清单。
+- 提交作者邮箱会写入**公开历史**。想隐藏真实邮箱，先设 GitHub 隐私邮箱再提交：
+  ```bash
+  git config user.email "<ID>+<用户名>@users.noreply.github.com"   # ID 见 GitHub → Settings → Emails
+  ```
+  只想对**单次提交**生效、不改配置：在命令前加环境变量
+  `GIT_AUTHOR_EMAIL=... GIT_COMMITTER_EMAIL=... git commit -m "..."`。
+- 自检/日志里的路径已统一输出为**相对项目根**（`liverag/config.py` 的 `_display_path`），不会把本机绝对路径写进仓库。
+- 别人 clone 后三步跑起来：`cp .env.example .env`（填 Key）→ `python -m liverag ingest`（重建索引）→ `pytest`（离线自检）。
