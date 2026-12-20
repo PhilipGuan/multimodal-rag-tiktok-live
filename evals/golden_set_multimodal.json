@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "version": "1.0",
+    "created_at": "2026-12-21",
+    "corpus": "knowledge/tiktok-live/",
+    "images": "evals/images/",
+    "total": 6,
+    "by_category": {"image_ocr": 2, "image_rule": 2, "cross_lingual": 2},
+    "evidence_rule": "每条 evidence 均为 knowledge/ 语料原文逐字片段（与 golden_set.json 同一判定法）",
+    "replay_rule": "replay_insight 是「VLM 应当产出的结构化洞察」的参考答案；离线跑用它复现 VLM 输出（只验证接线），live 跑用真实 VLM 产洞察（才评估识图质量）",
+    "note": "一经冻结不得修改；任何改动都会使历史指标失去可比性"
+  },
+  "items": [
+    {
+      "id": "m01",
+      "image": "images/tiktok_live_go_live_requirements.png",
+      "query": "这张截图里的开播门槛是什么？",
+      "lang": "zh",
+      "category": "image_rule",
+      "expected_terms": ["followers", "LIVE"],
+      "expected_ocr": ["1,000 followers"],
+      "evidence": ["Have 1,000 followers to go LIVE"],
+      "reference_points": ["开直播至少需要 1000 名粉丝", "该门槛可能因地区而异"],
+      "replay_insight": {
+        "summary": "一张 TikTok LIVE 开播条件说明截图，列出年龄与粉丝数要求",
+        "ocr_text": "To use LIVE on TikTok, you must: Be at least 18 years old to go LIVE. Have 1,000 followers to go LIVE (may vary across regions).",
+        "domain_hint": "TikTok LIVE 规则",
+        "search_terms": ["followers", "LIVE", "1000 followers", "go LIVE"]
+      }
+    },
+    {
+      "id": "m02",
+      "image": "images/tiktok_live_gifts_age.png",
+      "query": "根据这张图，直播中送礼物需要年满多少岁？",
+      "lang": "zh",
+      "category": "image_rule",
+      "expected_terms": ["Gifts", "18"],
+      "expected_ocr": ["18 years old", "19 in South Korea"],
+      "evidence": ["to send or receive Gifts during a LIVE"],
+      "reference_points": ["直播中赠送或接收礼物需年满 18 岁", "在韩国需年满 19 岁"],
+      "replay_insight": {
+        "summary": "TikTok LIVE 礼物功能的年龄要求截图",
+        "ocr_text": "To send or receive Gifts during a LIVE: Be at least 18 years old (or 19 in South Korea).",
+        "domain_hint": "TikTok LIVE 礼物规则",
+        "search_terms": ["Gifts", "18 years old", "send Gifts", "LIVE"]
+      }
+    },
+    {
+      "id": "m03",
+      "image": "images/tiktok_live_replays_30_days.png",
+      "query": "截图里说直播回放可以保留多久？",
+      "lang": "zh",
+      "category": "image_ocr",
+      "expected_terms": ["Replays", "30 days"],
+      "expected_ocr": ["30 days"],
+      "evidence": ["view and download for 30 days"],
+      "reference_points": ["直播回放是往期直播的录制文件", "回放可查看和下载 30 天"],
+      "replay_insight": {
+        "summary": "TikTok LIVE 回放（Replays）说明截图，提到保留时长",
+        "ocr_text": "LIVE replays are saved recordings of your past LIVE videos. Replays are available for you to view and download for 30 days.",
+        "domain_hint": "TikTok LIVE 回放",
+        "search_terms": ["replays", "LIVE replays", "30 days", "download"]
+      }
+    },
+    {
+      "id": "m04",
+      "image": "images/tiktok_live_blocked_keywords.png",
+      "query": "这张图里，直播聊天最多能屏蔽多少个关键词？",
+      "lang": "zh",
+      "category": "image_ocr",
+      "expected_terms": ["keywords", "500"],
+      "expected_ocr": ["500 keywords", "30 characters"],
+      "evidence": ["Add up to 500 keywords or phrases"],
+      "reference_points": ["直播聊天最多可屏蔽 500 个关键词或短语", "每个关键词最多包含 30 个字符"],
+      "replay_insight": {
+        "summary": "TikTok LIVE 聊天「屏蔽关键词」设置截图，含数量与字数上限",
+        "ocr_text": "Add up to 500 keywords or phrases that you want to block and hide from your LIVE chat. Each keyword can include up to 30 characters.",
+        "domain_hint": "TikTok LIVE 聊天设置",
+        "search_terms": ["blocked keywords", "500 keywords", "LIVE chat", "30 characters"]
+      }
+    },
+    {
+      "id": "m05",
+      "image": "images/tiktok_live_creator_chat_room.png",
+      "query": "图中说 Creator Chat Room 的人数上限是多少？",
+      "lang": "zh",
+      "category": "image_rule",
+      "expected_terms": ["chat rooms", "300 members"],
+      "expected_ocr": ["300 members", "5 admins"],
+      "evidence": ["create up to 20 chat rooms"],
+      "reference_points": ["最多可创建 20 个聊天室", "每个聊天室最多 300 名成员、5 名管理员"],
+      "replay_insight": {
+        "summary": "TikTok LIVE Creator Chat Room 创建上限说明截图",
+        "ocr_text": "You can create up to 20 chat rooms, each allowing up to 300 members and up to 5 admins.",
+        "domain_hint": "TikTok LIVE 聊天室",
+        "search_terms": ["Creator Chat Room", "20 chat rooms", "300 members", "admins"]
+      }
+    },
+    {
+      "id": "m06",
+      "image": "images/tiktok_coins_age.png",
+      "query": "According to this screenshot, what age is required to purchase Coins?",
+      "lang": "en",
+      "category": "cross_lingual",
+      "expected_terms": ["Coins", "18"],
+      "expected_ocr": ["18 years old"],
+      "evidence": ["18 years old (or 19 in South Korea) to purchase Coins"],
+      "reference_points": ["购买 Coins 需年满 18 岁", "在韩国需年满 19 岁"],
+      "replay_insight": {
+        "summary": "TikTok Coins 购买年龄要求截图",
+        "ocr_text": "Note: You must be at least 18 years old (or 19 in South Korea) to purchase Coins.",
+        "domain_hint": "TikTok Coins 规则",
+        "search_terms": ["Coins", "purchase Coins", "18 years old", "South Korea"]
+      }
+    }
+  ]
+}

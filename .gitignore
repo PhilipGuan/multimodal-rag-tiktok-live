@@ -1,0 +1,24 @@
+# —— 密钥（绝不能入库）——
+.env
+QWEN_API_KEY.txt
+*.key
+
+# —— Python ——
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# —— Jupyter ——
+.ipynb_checkpoints/
+
+# —— 本项目的产物（可重建，不入库）——
+# 向量库落盘目录 / 嵌入缓存
+.chroma/
+index_cache/
+eval_out/
+*.log
+
+# —— macOS ——
+.DS_Store

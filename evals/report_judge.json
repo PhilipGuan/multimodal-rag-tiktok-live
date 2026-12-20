@@ -1,0 +1,635 @@
+{
+  "generated_at": "2026-11-21T07:39:31+00:00",
+  "golden_set": "evals/golden_set.json",
+  "golden_meta": {
+    "version": "1.0",
+    "created_at": "2026-11-21",
+    "corpus": "knowledge/",
+    "total": 40,
+    "by_category": {
+      "faq_fact": 13,
+      "policy_rule": 13,
+      "cross_lingual": 14
+    },
+    "evidence_rule": "每条 evidence 均为语料原文逐字片段，已用 Grep 逐条校验可精确命中",
+    "note": "一经冻结不得修改；任何改动都会使历史指标失去可比性"
+  },
+  "items_used": 40,
+  "evidence_coverage": {
+    "total": 75,
+    "found": 75,
+    "coverage": 1.0,
+    "missing": []
+  },
+  "systems": [
+    {
+      "mode": "hybrid",
+      "metrics": {
+        "recall@5": 0.95,
+        "MRR@10": 0.8063,
+        "items": 40,
+        "faithfulness": 0.9,
+        "faithfulness_judged": 40,
+        "citation_ok": 0.925,
+        "citation_judged": 40
+      },
+      "by_category": {
+        "cross_lingual": {
+          "items": 14,
+          "recall@5": 0.8571,
+          "MRR@5": 0.7381
+        },
+        "faq_fact": {
+          "items": 13,
+          "recall@5": 1.0,
+          "MRR@5": 0.8269
+        },
+        "policy_rule": {
+          "items": 13,
+          "recall@5": 1.0,
+          "MRR@5": 0.859
+        }
+      },
+      "by_lang": {
+        "en": {
+          "items": 26,
+          "recall@5": 1.0,
+          "MRR@5": 0.8429
+        },
+        "zh": {
+          "items": 14,
+          "recall@5": 0.8571,
+          "MRR@5": 0.7381
+        }
+      },
+      "items": [
+        {
+          "id": "q01",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How many followers do I need to go LIVE on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "You need 1,000 followers to go LIVE on TikTok, though this requirement may vary across regions [1]. You must also be at least 18 years old to go LIVE [1].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q02",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What age must I be to send or receive Gifts during a LIVE?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": false,
+          "citation_ok": false,
+          "answer": "You must be at least 18 years old, or 19 in South Korea, to send or receive Gifts during a LIVE [2]. The same age requirement applies to purchasing and using Coins to send Gifts [1], and to going LIVE itself [4].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q03",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How long are TikTok LIVE replays available?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "TikTok LIVE replays (saved recordings of your past LIVE videos) are available to view and download for 30 days [1].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q04",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How many keywords can I block in my LIVE chat?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "You can block up to 500 keywords or phrases in your LIVE chat, and each keyword can include up to 30 characters [1].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q05",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What are the size limits for a Creator Chat Room?",
+          "hit_in_topk": true,
+          "first_rank": 4,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "You can create up to 20 chat rooms, and each chat room allows up to 300 members and up to 5 admins [4].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q06",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How long do I have to keep my Fan Club status active?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "You must earn points within 7 days of the creator going LIVE to keep your fan status; otherwise it will automatically pause, and you'll get a reminder if your membership is close to being paused [1].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q07",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How many LIVE Communities can I subscribe to in the app?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "In the app, you can subscribe to a maximum of 20 LIVE Communities [1].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q08",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What are the age requirements for LIVE subscription?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "LIVE subscription is only available to users who are at least 18 years old, with the exception that you must be 19 years old in South Korea [1].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q09",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How much U.S. tax is withheld on rewards for non-U.S. creators?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "For non-U.S. creators, tax withholding typically applies at a rate of 30% on U.S.-source income, meaning only the portion of your rewards generated from U.S. engagement is generally subject to U.S. tax [1].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q10",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "When is Form 1042-S issued, and can delivery be delayed?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "Form 1042-S is generally issued by March 15th of the year following the year in which the payment was made, but delivery may be delayed by up to 30 days [1].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q11",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "Which tax form should U.S. citizens complete, and which should non-U.S. creators complete?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "U.S. citizens must complete Form W-9 [2][3]. Non-U.S. citizens or entities should complete Form W-8BEN or Form W-8BEN-E [2].\n\nYou can access the applicable form in your wallet under **Tax information** [2].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q12",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What is the minimum age to purchase Coins on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "You must be at least 18 years old to purchase Coins, or 19 years old in South Korea [1]. Purchasing and using Coins is also currently available only in certain regions [4].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q13",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How can a viewer opt out of the Gift Gallery ranking?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "A viewer can opt out by going to **Settings** and turning off **Viewer ranking** [2]. After that, their username and activity information won't appear in Gift Galleries, and they won't be recognized as a title gifter during LIVE videos [2].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q14",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "What is the minimum age to have a TikTok account?",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "You must be at least 13 years old to have a TikTok account [1][3]. In some places, the minimum age may differ based on local laws [1][3].\n\nIf we find that someone is too young to have an account, we will ban that account [3], and if you believe your account was removed by mistake, you can file an appeal [2].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q15",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "How old do I need to be to use Direct Messages (DMs) on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "You must be at least 16 years old to use Direct Messages (DMs) on TikTok [1][3].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q16",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "At what age can my videos appear in the For You feed?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": false,
+          "citation_ok": true,
+          "answer": "You need to be at least 16 years old for your videos to appear in the For You feed (FYF) [2].\n\nNote that this is one of the age limits TikTok sets for certain features [2]. Separately, content that falls under the \"FYF Ineligible\" standards won't be recommended in the FYF regardless of the creator's age [1].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q17",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "How many core principles guide TikTok's Community Guidelines?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "TikTok has eight core principles that guide how its rules are developed and how enforcement decisions are made [1][2].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q18",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "What happens to rule-breaking content allowed under public interest exceptions?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "Content that would otherwise violate the rules may be allowed to remain on TikTok under public interest exceptions [2]. However, even when content is allowed under such an exception, TikTok may still make it ineligible for the FYF, add a warning screen, or add a context label [1]. Warnings may also be added to help users manage their experience, especially for potentially distressing scenes [3].\n\nNo exceptions are made for content that could cause extreme harm, such as showing explicit imagery of abuse involving a young person [1].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q19",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "What kind of content is excluded from the For You feed?",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "Content that meets the \"FYF Ineligible\" standards in TikTok's Community Guidelines is not recommended in the For You feed [1][3]. Suspected paid political advertising is also ineligible for the For You feed [2].\n\nThe knowledge base does not contain the actual list of content categories that fall under \"FYF Ineligible\" — the references only point to those sections of the Community Guidelines without listing them, so I can't enumerate the specific types of excluded content.",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q20",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow misinformation?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "No — TikTok does not allow misinformation that could cause significant harm to individuals or society, regardless of the intent of the person posting it [1].\n\nDetails:\n\n- Prohibited content includes hoaxes, misleading AIGC, harmful conspiracy theories, and other false information related to public safety, crises, or major civic events, when such content may lead to violence or cause public panic [1].\n- Specifically not allowed: misinformation that poses a risk to public safety or incites panic (including presenting past crisis events as recent or claiming critical resources are unavailable during emergencies); health misinformation that could cause significant harm, such as promoting unproven treatments that may be fatal, discouraging professional care for life-threatening conditions, or spreading false information about how such conditions are transmitted; misinformation denying climate change, misrepresenting its causes, or contradicting its established environmental impact; and conspiracy theories or hoaxes that could cause significant harm, such as those making a violent call to action or linked to previous violence [4].\n- On civic and election integrity, TikTok does not allow misinformation that could prevent people from voting, interfere with elections, or encourage the unlawful disruption of results, and it draws the line at content that could mislead voters or cause real-world harm [5][2].\n- TikTok works with independent fact-checkers and experts to assess the accuracy of content and factors their assessments into moderation decisions [1].\n\nNote: this policy was released August 25, 2026 and effective September 24, 2026 [3].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q21",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Do I have to label AI-generated content on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "Yes — you must label AI-generated or significantly edited content that shows realistic-looking scenes or people [1][2]. Unlabeled content may be removed, restricted, or labeled by TikTok's team, depending on the harm it could cause [1].\n\nHow to disclose: you can add your own clear caption, sticker, or watermark, or use the AIGC label for AI-generated content [2].\n\nDisclosure is needed when content isn't harmful but could be confusing, including when a face is replaced with someone else's, AI tools make it look like someone said something they didn't, a background/object/person is added or removed in a misleading way, or AI-generated audio mimics the voice of a real person [2].\n\nDisclosure isn't needed for small edits like color correction, reframing, or cropping; artistic styles like anime; or generic text-to-speech narration when the TTS isn't a recognizable voice of a known individual [4].\n\nNote that even with labels, some edited or AI-generated content is still not allowed — for example, content that's misleading about matters of public importance or harmful to individuals [3].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q22",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow content that promotes suicide or self-harm?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "No. TikTok does not allow content that shows, promotes, or provides instructions for suicide or self-harm [4], and it also does not allow sharing plans for suicide or self-harm or highly detailed descriptions of suicide or self-harm acts or methods [1].\n\nBy contrast, content such as hopeful messages or personal stories about overcoming suicidal thoughts or self-harm (with no mention of specific methods), prevention information like warning signs or where to get help, and documentary or educational content raising awareness is allowed unless it includes detailed descriptions or imagery [3].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q23",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow sharing personal information?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "No — TikTok does not allow sharing personal information that could lead to harm.\n\n- TikTok prohibits content containing personal information that could lead to stalking, identity theft, fraud, or other harm, including content someone posted themselves or consented to being shared by others [1][2].\n- It may also remove moderate-risk personal information shared without consent if it puts someone at risk of psychological harm, and generally requires additional context to remove these types of personal information [3].\n- High-risk personal information — defined as information with heightened potential to cause physical, financial, or psychological harm — includes home address, account login information, sensitive payment information, and identity numbers [3].\n- Separately, giving someone else your login information or letting them break TikTok's rules on your account is not allowed [4].\n\nIf you think your privacy has been violated, you can report it through TikTok's privacy report page [3].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q24",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow trading regulated or high-risk goods and services?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "No. TikTok does not allow trading, marketing, or providing access to regulated, prohibited, or high-risk goods and services [1][2].\n\nLimited exceptions exist: verified business accounts and verified TikTok Shop sellers may be allowed to sell or market some regulated items if they meet strict requirements [2], and in some cases limited paid advertising from verified business accounts that meet TikTok's policies and legal requirements may be allowed where potential harms can be mitigated by additional controls [4]. Certain content, such as financial education, discussions of substance misuse or recovery, advocacy around public policies, and documentary or educational content, may be allowed in some regions from qualifying accounts [3].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q25",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow hate speech?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "No. TikTok does not allow hate speech, hateful behavior, or promotion of hateful ideologies [1]. This includes content that attacks people based on protected attributes such as race, religion, gender, or sexual orientation [1].\n\nDiscussions about social and political issues are welcome but must be respectful, and content that indirectly demeans or furthers exclusion of protected groups may not be eligible for the FYF [1].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q26",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow animal abuse content?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": false,
+          "citation_ok": false,
+          "answer": "No. TikTok does not allow animal abuse, cruelty, neglect, or any other form of animal exploitation [2].\n\nContent that is not allowed includes showing or promoting inhumane slaughter, mutilation, or abuse of animals (including staged animal fights); showing or promoting mistreatment or neglect of animals, such as malnourishment; showing dismembered, mutilated, charred, burned, or severely injured animals; poaching; and bestiality [1]. Such animal abuse content is also marked FYF INELIGIBLE [1].",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q27",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "使用 Coins 和礼物需要多大年龄？",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": true,
+          "citation_ok": false,
+          "answer": "使用 Coins 和礼物需要年满 18 岁（韩国为 19 岁）[2][5]。",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q28",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "开通 LIVE 礼物需要满足哪些条件？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "开通 LIVE Gifts 需要同时满足以下条件[1]：\n\n- 你所在地区已开放 LIVE Gifts 功能[1]\n- 你的年龄必须达到 18 岁，韩国为 19 岁[1]\n- 你具备开播资格[1]\n- 你的账号状态良好，并遵守社区准则和服务条款[1]\n\n另外，政府账号、政客账号、政党账号及其他公共利益账号不符合通过 LIVE Gifts 收取 Diamonds 的资格[1]。",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q29",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "提现时最多能绑定几个国家？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "根据政策，你最多只能在 **2 个国家**绑定国家或支付方式；绑定超过 2 个国家是不允许的 [1]。\n\n此外，部分地区的提现功能不可用 [1]。",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q30",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "已经用掉的 Coins 还能退款吗？",
+          "hit_in_topk": false,
+          "first_rank": 6,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "知识库中未找到关于「已经用掉的 Coins 能否退款」的明确依据。\n\n现有资料只涉及退款后 Coins 的处理：收到退款时，TikTok 会扣除已退的 Coins；如果当前余额不足，剩余部分会在下次充值时扣除 [1]。如果 Coins 余额为负数，说明扣除退款 Coins 时余额不足，平台会在你账户中有足够 Coins 时扣除剩余部分 [2]。资料中也只说明了如何对 Coins 充值提交退款申请，即说明具体订单、账号用户名和订单交易 ID [3]。\n\n目前缺少的是「已消费/已使用 Coins 是否属于可退款范围」这一规则说明。",
+          "notes": [
+            "recall@5 未命中（首次命中名次 6）"
+          ]
+        },
+        {
+          "id": "q31",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "充值的退款多久能到账？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "退款获批后，最多需要 7 个工作日退回到你充值时所使用的支付方式，平台会通过站内信通知你 [1]。\n\n另外提醒：每笔充值订单只能整笔退款 [1][2]；通常需在付款之日起 14 天内申请退款，逾期申请将不被接受 [2]。",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q32",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "什么情况会导致 TikTok 账号被封禁？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "可能导致 TikTok 账号被封禁的情况，参考资料中明确提到的有以下几类：\n\n**使用自动化工具或绕过系统**\n严格禁止使用自动化工具、脚本或其他旨在绕过平台系统的伎俩，这类行为可能导致内容被移除、账号被封禁或其他处置 [1]。账号被限制或封禁后，不得创建或使用另一个账号来绕过 [1]。\n\n**严重违规**\n若严重违反规则或试图规避执法，平台可能封禁其所有账号，包括关联账号 [3]。资料列出的严重违规包括：在存在可信伤害风险或公共安全危险时煽动或威胁严重暴力；涉及儿童性虐待（包括分享、帮助他人获取或下载 CSAM、引诱未成年人或性诱导）；分享成人性虐待的露骨图像（包括非自愿行为或基于图像的虐待）；协调或协助人口贩运或走私 [3]。\n\n**其他账号层面的处置**\n除封禁外，平台还可能封禁你创建的其他或新账号，或限制你的账号，包括限制发布新内容、出现在搜索结果前列或 FYF 中的能力 [1]。\n\n另需说明：[5] 列出了不被允许的平台安全行为（如向他人提供登录信息、使用未授权方式访问 TikTok、传播恶意软件、钓鱼窃取信息、逆向工程等），但该条资料未直接说明这些行为对应的封禁后果，因此此处不作推断。",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q33",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "多大年龄才能使用 TikTok 的变现功能？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "使用 TikTok 变现功能需要年满 18 岁 [1]。",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q34",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "哪些内容不会被推荐进「For You」信息流？",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "知识库中未找到「For You」信息流不予推荐内容的具体清单。\n\n目前只能确认：被判定为符合社区准则中「FYF Ineligible（不符合 For You 推荐资格）」标准的内容，不会在 For You 信息流中被推荐 [1]；但该标准的具体条目未包含在参考资料中 [1]。\n\n此外，推荐系统会避免重复推荐可能带来负面体验的内容，例如极端健身或节食、性暗示、悲伤情绪或过度泛化的心理健康建议 [3]。不过，这属于推荐系统避免重复推荐的做法，并不等同于「FYF Ineligible」的判定标准 [3]。\n\n要准确回答你的问题，还需要补充「For You feed Eligibility Standards」页面中列出的具体不予推荐内容类别。",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q35",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "TikTok 允许付费政治广告吗？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "不允许。TikTok 禁止任何形式的付费政治广告 [1][5]。这包括创作者因制作品牌政治内容而获得报酬，以及在平台上使用 Promote 等推广工具；政治人物和机构发布的任何广告也被禁止，涉嫌付费政治广告的内容不具备进入 For You 推荐流的资格 [1]。无论是否披露，付费政治广告都属于不允许的内容 [3]。",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q36",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "未经二次创作直接搬运他人内容会被推荐吗？",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "不会。包含未添加任何新内容的非原创或搬运素材，不具备进入「为你推荐」的资格 [3]。此外，只有发布自己创作或有权分享的内容才合规；若内容侵犯他人知识产权，平台一旦知晓会将其下架 [3][4]。",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q37",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "展示危险挑战的内容会被如何处理？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "展示危险挑战的内容原则上不被允许：平台不允许展示或推广危险活动、挑战的内容 [2][4]。\n\n具体处理方式：\n- 描绘可能被模仿、并可能造成严重身体伤害的活动的内容，会被移除 [1]。\n- 展示可能导致中度身体伤害的活动的内容，不符合 FYF 资格、仅限 18 岁及以上用户观看，并可能附加警告标签 [1]。\n- 由专业人士完成的特技、格斗运动或极限运动内容，会附加警告标签 [1]。\n\n补充说明：以纪录片或教育形式报道危险活动与挑战的内容属于允许范围，除非其助长模仿行为 [5]。",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q38",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "尝试逆向工程 TikTok 的系统会违反规则吗？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "会违反。TikTok 明确禁止尝试逆向工程其代码、系统或算法，也禁止基于这些内容创建自己的版本 [1]。",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q39",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "未达到最低年龄的账号会怎样处理？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": true,
+          "citation_ok": true,
+          "answer": "未达到最低年龄的账号，平台会视情况移除或封禁：\n\n- 平台规定用户必须至少年满 13 岁才能拥有 TikTok 账号，部分地区的年龄限制不同；一旦发现某人年龄太小、不具备拥有账号的资格，平台会封禁该账号 [2]。\n- 当平台认为某位用户未达到最低年龄要求时，会移除该账号；如果认为某人未达到某项设有最低年龄要求的功能所需的年龄，平台会限制其访问这些功能 [1]。\n- 在美国，未达到最低年龄的用户会自动进入一种带有额外安全功能的特殊体验 [1][2]。\n- 如果账号被移除，但用户认为这是误判，可以提交申诉；任何人都可以通过应用内或在线渠道举报其认为年龄过小、不具备拥有账号资格的账号 [1]。\n\n至于封禁之外的其他处理方式，例如警告、临时功能限制，参考资料仅说明这些适用于违反社区准则的情形，未专门针对未成年账号作出说明 [5]。",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q40",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "直播中出现不适合年轻人的内容会被怎样限制？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": false,
+          "citation_ok": true,
+          "answer": "当直播中出现不适合年轻人的内容时，平台可能会采取以下限制措施：\n\n- 如果直播含不适合年轻人的内容或行为，直播会被限制为仅 18 岁及以上用户可观看 [1]。\n- 如果创作者反复分享未达到 FYF（For You Feed）标准的内容，平台可能施加临时限制，例如降低直播的曝光度，或限制使用某些直播功能 [1]。\n- 在多嘉宾直播中，如果嘉宾分享违规内容，该嘉宾会被移出直播，创作者可能被临时剥夺嘉宾功能的使用权限；严重情况下，整个直播间可能被停止。如果嘉宾分享的内容不符合 FYF 标准，该直播会被移出 FYF [3]。\n- 此外，冒充他人或未经许可转播他人内容，也可能导致限制 [1]。",
+          "notes": [
+            "recall@5 命中"
+          ]
+        }
+      ]
+    }
+  ],
+  "rerank_decision": {
+    "triggered": false,
+    "criterion": "recall@5 < 0.85 或 MRR@10 < 0.7",
+    "detail": "recall@5=0.95（<0.85 触发） / MRR@10=0.8063（<0.7 触发）",
+    "decision": "不实施 E4：基已达线"
+  }
+}

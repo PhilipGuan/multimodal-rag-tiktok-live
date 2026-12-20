@@ -1,0 +1,202 @@
+{
+  "generated_at": "2026-12-20T16:28:46+00:00",
+  "golden_set": "evals/golden_set_multimodal.json",
+  "golden_meta": {
+    "version": "1.0",
+    "created_at": "2026-12-21",
+    "corpus": "knowledge/tiktok-live/",
+    "images": "evals/images/",
+    "total": 6,
+    "by_category": {
+      "image_ocr": 2,
+      "image_rule": 2,
+      "cross_lingual": 2
+    },
+    "evidence_rule": "每条 evidence 均为 knowledge/ 语料原文逐字片段（与 golden_set.json 同一判定法）",
+    "replay_rule": "replay_insight 是「VLM 应当产出的结构化洞察」的参考答案；离线跑用它复现 VLM 输出（只验证接线），live 跑用真实 VLM 产洞察（才评估识图质量）",
+    "note": "一经冻结不得修改；任何改动都会使历史指标失去可比性"
+  },
+  "backend": "replay(离线：用 replay_insight 复现 VLM 输出，仅验证接线)",
+  "mode": "hybrid",
+  "metrics": {
+    "recall@5_text_only": 0.8333,
+    "recall@5_with_image": 1.0,
+    "augmentation_uplift": 0.1667,
+    "lift_items": 1,
+    "loss_items": 0,
+    "structured_rate": 1.0,
+    "term_hit_rate": 1.0,
+    "ocr_hit_rate": 1.0,
+    "items": 6
+  },
+  "items": [
+    {
+      "id": "m01",
+      "image": "images/tiktok_live_go_live_requirements.png",
+      "query": "这张截图里的开播门槛是什么？",
+      "lang": "zh",
+      "category": "image_rule",
+      "augmented_query": "这张截图里的开播门槛是什么？ followers LIVE 1000 followers go LIVE",
+      "augmented": true,
+      "insight": {
+        "summary": "一张 TikTok LIVE 开播条件说明截图，列出年龄与粉丝数要求",
+        "ocr_text": "To use LIVE on TikTok, you must: Be at least 18 years old to go LIVE. Have 1,000 followers to go LIVE (may vary across regions).",
+        "domain_hint": "TikTok LIVE 规则",
+        "search_terms": [
+          "followers",
+          "LIVE",
+          "1000 followers",
+          "go LIVE"
+        ],
+        "used_vlm": false
+      },
+      "hit_text_only": false,
+      "hit_with_image": true,
+      "first_rank_text_only": null,
+      "first_rank_with_image": 1,
+      "structured": true,
+      "term_hit": true,
+      "ocr_hit": true
+    },
+    {
+      "id": "m02",
+      "image": "images/tiktok_live_gifts_age.png",
+      "query": "根据这张图，直播中送礼物需要年满多少岁？",
+      "lang": "zh",
+      "category": "image_rule",
+      "augmented_query": "根据这张图，直播中送礼物需要年满多少岁？ Gifts 18 years old send Gifts LIVE",
+      "augmented": true,
+      "insight": {
+        "summary": "TikTok LIVE 礼物功能的年龄要求截图",
+        "ocr_text": "To send or receive Gifts during a LIVE: Be at least 18 years old (or 19 in South Korea).",
+        "domain_hint": "TikTok LIVE 礼物规则",
+        "search_terms": [
+          "Gifts",
+          "18 years old",
+          "send Gifts",
+          "LIVE"
+        ],
+        "used_vlm": false
+      },
+      "hit_text_only": true,
+      "hit_with_image": true,
+      "first_rank_text_only": 2,
+      "first_rank_with_image": 1,
+      "structured": true,
+      "term_hit": true,
+      "ocr_hit": true
+    },
+    {
+      "id": "m03",
+      "image": "images/tiktok_live_replays_30_days.png",
+      "query": "截图里说直播回放可以保留多久？",
+      "lang": "zh",
+      "category": "image_ocr",
+      "augmented_query": "截图里说直播回放可以保留多久？ replays LIVE replays 30 days download",
+      "augmented": true,
+      "insight": {
+        "summary": "TikTok LIVE 回放（Replays）说明截图，提到保留时长",
+        "ocr_text": "LIVE replays are saved recordings of your past LIVE videos. Replays are available for you to view and download for 30 days.",
+        "domain_hint": "TikTok LIVE 回放",
+        "search_terms": [
+          "replays",
+          "LIVE replays",
+          "30 days",
+          "download"
+        ],
+        "used_vlm": false
+      },
+      "hit_text_only": true,
+      "hit_with_image": true,
+      "first_rank_text_only": 1,
+      "first_rank_with_image": 1,
+      "structured": true,
+      "term_hit": true,
+      "ocr_hit": true
+    },
+    {
+      "id": "m04",
+      "image": "images/tiktok_live_blocked_keywords.png",
+      "query": "这张图里，直播聊天最多能屏蔽多少个关键词？",
+      "lang": "zh",
+      "category": "image_ocr",
+      "augmented_query": "这张图里，直播聊天最多能屏蔽多少个关键词？ blocked keywords 500 keywords LIVE chat 30 characters",
+      "augmented": true,
+      "insight": {
+        "summary": "TikTok LIVE 聊天「屏蔽关键词」设置截图，含数量与字数上限",
+        "ocr_text": "Add up to 500 keywords or phrases that you want to block and hide from your LIVE chat. Each keyword can include up to 30 characters.",
+        "domain_hint": "TikTok LIVE 聊天设置",
+        "search_terms": [
+          "blocked keywords",
+          "500 keywords",
+          "LIVE chat",
+          "30 characters"
+        ],
+        "used_vlm": false
+      },
+      "hit_text_only": true,
+      "hit_with_image": true,
+      "first_rank_text_only": 1,
+      "first_rank_with_image": 1,
+      "structured": true,
+      "term_hit": true,
+      "ocr_hit": true
+    },
+    {
+      "id": "m05",
+      "image": "images/tiktok_live_creator_chat_room.png",
+      "query": "图中说 Creator Chat Room 的人数上限是多少？",
+      "lang": "zh",
+      "category": "image_rule",
+      "augmented_query": "图中说 Creator Chat Room 的人数上限是多少？ Creator Chat Room 20 chat rooms 300 members admins",
+      "augmented": true,
+      "insight": {
+        "summary": "TikTok LIVE Creator Chat Room 创建上限说明截图",
+        "ocr_text": "You can create up to 20 chat rooms, each allowing up to 300 members and up to 5 admins.",
+        "domain_hint": "TikTok LIVE 聊天室",
+        "search_terms": [
+          "Creator Chat Room",
+          "20 chat rooms",
+          "300 members",
+          "admins"
+        ],
+        "used_vlm": false
+      },
+      "hit_text_only": true,
+      "hit_with_image": true,
+      "first_rank_text_only": 2,
+      "first_rank_with_image": 1,
+      "structured": true,
+      "term_hit": true,
+      "ocr_hit": true
+    },
+    {
+      "id": "m06",
+      "image": "images/tiktok_coins_age.png",
+      "query": "According to this screenshot, what age is required to purchase Coins?",
+      "lang": "en",
+      "category": "cross_lingual",
+      "augmented_query": "According to this screenshot, what age is required to purchase Coins? Coins purchase Coins 18 years old South Korea",
+      "augmented": true,
+      "insight": {
+        "summary": "TikTok Coins 购买年龄要求截图",
+        "ocr_text": "Note: You must be at least 18 years old (or 19 in South Korea) to purchase Coins.",
+        "domain_hint": "TikTok Coins 规则",
+        "search_terms": [
+          "Coins",
+          "purchase Coins",
+          "18 years old",
+          "South Korea"
+        ],
+        "used_vlm": false
+      },
+      "hit_text_only": true,
+      "hit_with_image": true,
+      "first_rank_text_only": 4,
+      "first_rank_with_image": 2,
+      "structured": true,
+      "term_hit": true,
+      "ocr_hit": true
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "version": "1.0",
+    "created_at": "2026-11-21",
+    "corpus": "knowledge/",
+    "total": 40,
+    "by_category": {"faq_fact": 13, "policy_rule": 13, "cross_lingual": 14},
+    "evidence_rule": "每条 evidence 均为语料原文逐字片段，已用 Grep 逐条校验可精确命中",
+    "note": "一经冻结不得修改；任何改动都会使历史指标失去可比性"
+  },
+  "items": [
+    {
+      "id": "q01",
+      "query": "How many followers do I need to go LIVE on TikTok?",
+      "lang": "en",
+      "category": "faq_fact",
+      "evidence": ["Have 1,000 followers to go LIVE"],
+      "reference_points": ["开直播至少需要 1000 名粉丝", "该粉丝门槛可能因地区而异"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q02",
+      "query": "What age must I be to send or receive Gifts during a LIVE?",
+      "lang": "en",
+      "category": "faq_fact",
+      "evidence": ["(or 19 in South Korea) to send or receive Gifts"],
+      "reference_points": ["直播中赠送或接收礼物需年满 18 岁", "在韩国需年满 19 岁"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q03",
+      "query": "How long are TikTok LIVE replays available?",
+      "lang": "en",
+      "category": "faq_fact",
+      "evidence": ["saved recordings of your past LIVE videos", "view and download for 30 days"],
+      "reference_points": ["直播回放（LIVE replays）是往期直播的录制文件", "回放可查看和下载 30 天"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q04",
+      "query": "How many keywords can I block in my LIVE chat?",
+      "lang": "en",
+      "category": "faq_fact",
+      "evidence": ["Add up to 500 keywords or phrases", "can include up to 30 characters"],
+      "reference_points": ["直播聊天中最多可屏蔽 500 个关键词或短语", "每个关键词最多可包含 30 个字符"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q05",
+      "query": "What are the size limits for a Creator Chat Room?",
+      "lang": "en",
+      "category": "faq_fact",
+      "evidence": ["create up to 20 chat rooms", "up to 300 members and up to 5 admins"],
+      "reference_points": ["最多可创建 20 个聊天室", "每个聊天室最多可有 300 名成员和 5 名管理员"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q06",
+      "query": "How long do I have to keep my Fan Club status active?",
+      "lang": "en",
+      "category": "faq_fact",
+      "evidence": ["within 7 days of the creator going LIVE", "otherwise it will automatically pause"],
+      "reference_points": ["需在创作者开播后 7 天内获得积分以保住粉丝身份", "否则粉丝身份会自动暂停"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q07",
+      "query": "How many LIVE Communities can I subscribe to in the app?",
+      "lang": "en",
+      "category": "faq_fact",
+      "evidence": ["you can subscribe to is 20", "subscribe to more LIVE Communities on the TikTok website"],
+      "reference_points": ["在应用内最多可订阅 20 个 LIVE Communities", "可在 TikTok 网站上订阅更多"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q08",
+      "query": "What are the age requirements for LIVE subscription?",
+      "lang": "en",
+      "category": "faq_fact",
+      "evidence": ["users who are at least 18 years old", "you must be 19 years old in South Korea"],
+      "reference_points": ["LIVE 订阅要求用户至少 18 岁", "在韩国需年满 19 岁"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q09",
+      "query": "How much U.S. tax is withheld on rewards for non-U.S. creators?",
+      "lang": "en",
+      "category": "faq_fact",
+      "evidence": ["portion of your rewards generated from U.S. engagement", "at a rate of 30% on U.S. source income"],
+      "reference_points": ["非美国公民仅其来自美国互动的收入部分需缴纳美国税", "美国来源收入的预扣税率通常为 30%"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q10",
+      "query": "When is Form 1042-S issued, and can delivery be delayed?",
+      "lang": "en",
+      "category": "faq_fact",
+      "evidence": ["issued by March 15th of the year following", "delayed by up to 30 days"],
+      "reference_points": ["1042-S 表通常在付款次年的 3 月 15 日前签发", "送达可能最多延迟 30 天"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q11",
+      "query": "Which tax form should U.S. citizens complete, and which should non-U.S. creators complete?",
+      "lang": "en",
+      "category": "faq_fact",
+      "evidence": ["Form W-9 (for U.S. citizens)", "Form W-8BEN or W-8BEN-E"],
+      "reference_points": ["美国公民需填写 W-9 表", "非美国公民或实体需填写 W-8BEN 或 W-8BEN-E 表"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q12",
+      "query": "What is the minimum age to purchase Coins on TikTok?",
+      "lang": "en",
+      "category": "faq_fact",
+      "evidence": ["18 years old (or 19 in South Korea) to purchase Coins"],
+      "reference_points": ["购买 Coins 需年满 18 岁", "在韩国需年满 19 岁"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q13",
+      "query": "How can a viewer opt out of the Gift Gallery ranking?",
+      "lang": "en",
+      "category": "faq_fact",
+      "evidence": ["turning off Viewer ranking", "recognized as a title gifter during LIVE videos"],
+      "reference_points": ["观众可在设置中关闭 Viewer ranking 以退出礼物榜单", "关闭后不会再在直播期间被识别为 title gifter"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q14",
+      "query": "What is the minimum age to have a TikTok account?",
+      "lang": "en",
+      "category": "policy_rule",
+      "evidence": ["You must be at least 13 years old to have a TikTok account", "some places have different age restrictions"],
+      "reference_points": ["拥有 TikTok 账号需年满 13 岁", "部分地区的年龄限制可能不同"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/accounts-features.md"]
+    },
+    {
+      "id": "q15",
+      "query": "How old do I need to be to use Direct Messages (DMs) on TikTok?",
+      "lang": "en",
+      "category": "policy_rule",
+      "evidence": ["You must be 16 and older to use DMs", "Direct messages (DMs) include private DMs and group chats"],
+      "reference_points": ["使用私信（DMs）需年满 16 岁", "私信包括一对一私信和群聊"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/accounts-features.md"]
+    },
+    {
+      "id": "q16",
+      "query": "At what age can my videos appear in the For You feed?",
+      "lang": "en",
+      "category": "policy_rule",
+      "evidence": ["needing to be 16+ for your videos to appear in the FYF", "or to use Direct Messages"],
+      "reference_points": ["视频要出现在 For You 信息流（FYF）需年满 16 岁", "使用 Direct Messages（私信）也需年满 16 岁"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/youth-safety.md"]
+    },
+    {
+      "id": "q17",
+      "query": "How many core principles guide TikTok's Community Guidelines?",
+      "lang": "en",
+      "category": "policy_rule",
+      "evidence": ["TikTok has eight core principles", "goal of preventing harm and enabling expression"],
+      "reference_points": ["TikTok 有八条核心原则指导规则制定与执行", "这些原则的根本目标是防止伤害并赋能表达"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/community-principles.md"]
+    },
+    {
+      "id": "q18",
+      "query": "What happens to rule-breaking content allowed under public interest exceptions?",
+      "lang": "en",
+      "category": "policy_rule",
+      "evidence": ["under public interest exceptions", "Make it ineligible for the FYF"],
+      "reference_points": ["在公共利益例外下，部分本可能违规的内容可被允许保留", "但即便允许，内容仍可能被排除出 FYF 或被加警告页"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/enforcement.md"]
+    },
+    {
+      "id": "q19",
+      "query": "What kind of content is excluded from the For You feed?",
+      "lang": "en",
+      "category": "policy_rule",
+      "evidence": ["content that may not be suitable for a broad audience"],
+      "reference_points": ["不适合广泛受众的内容会被排除在 For You 信息流（FYF）之外", "FYF 面向从青少年到祖辈的广泛人群"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/fyf-standards.md"]
+    },
+    {
+      "id": "q20",
+      "query": "Does TikTok allow misinformation?",
+      "lang": "en",
+      "category": "policy_rule",
+      "evidence": ["misinformation that could cause significant harm", "no matter the intent of the person posting it"],
+      "reference_points": ["不允许会对个人或社会造成重大伤害的虚假信息", "无论发布者的意图如何"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/integrity-authenticity.md"]
+    },
+    {
+      "id": "q21",
+      "query": "Do I have to label AI-generated content on TikTok?",
+      "lang": "en",
+      "category": "policy_rule",
+      "evidence": ["AI-generated or significantly edited content", "Unlabeled content may be removed, restricted, or labeled"],
+      "reference_points": ["展示逼真场景或人物的 AI 生成或显著编辑内容必须标注", "未标注内容可能被移除、受限或由平台打标"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/integrity-authenticity.md"]
+    },
+    {
+      "id": "q22",
+      "query": "Does TikTok allow content that promotes suicide or self-harm?",
+      "lang": "en",
+      "category": "policy_rule",
+      "evidence": ["showing, promoting, or sharing plans for suicide", "giving instructions for suicide or self-harm"],
+      "reference_points": ["不允许展示、推广或分享自杀或自残计划", "也不允许提供自杀或自残的指引"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/mental-behavioral-health.md"]
+    },
+    {
+      "id": "q23",
+      "query": "Does TikTok allow sharing personal information?",
+      "lang": "en",
+      "category": "policy_rule",
+      "evidence": ["personal information that could lead to stalking", "content that someone has posted themselves"],
+      "reference_points": ["不允许发布可能导致跟踪、身份盗用、欺诈等伤害的个人信息", "包括本人发布或经其同意由他人分享的信息"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/privacy-security.md"]
+    },
+    {
+      "id": "q24",
+      "query": "Does TikTok allow trading regulated or high-risk goods and services?",
+      "lang": "en",
+      "category": "policy_rule",
+      "evidence": ["trading, marketing, or providing access to regulated", "we prohibit both promotion and showing their use"],
+      "reference_points": ["不允许交易、营销或提供受管制、违禁或高风险的商品与服务", "对最有害的商品和服务，连推广和展示其使用都被禁止"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/regulated-commercial-activities.md"]
+    },
+    {
+      "id": "q25",
+      "query": "Does TikTok allow hate speech?",
+      "lang": "en",
+      "category": "policy_rule",
+      "evidence": ["hateful behavior, or promotion of hateful ideologies", "based on protected attributes like race"],
+      "reference_points": ["不允许仇恨言论、仇恨行为或宣扬仇恨意识形态", "包括基于种族等受保护特征攻击他人"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/safety-civility.md"]
+    },
+    {
+      "id": "q26",
+      "query": "Does TikTok allow animal abuse content?",
+      "lang": "en",
+      "category": "policy_rule",
+      "evidence": ["animal abuse, cruelty, neglect, or any other form", "including staged animal fights"],
+      "reference_points": ["不允许虐待、残忍对待、忽视动物或任何形式的动物剥削", "包括摆拍的动物打斗"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/sensitive-mature-themes.md"]
+    },
+    {
+      "id": "q27",
+      "query": "使用 Coins 和礼物需要多大年龄？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["(or 19 in South Korea) to access Coins and Gifts"],
+      "reference_points": ["使用 Coins 和礼物需年满 18 岁", "在韩国需年满 19 岁"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q28",
+      "query": "开通 LIVE 礼物需要满足哪些条件？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["Live in a location where LIVE Gifts is available", "Be eligible to go LIVE"],
+      "reference_points": ["开通 LIVE 礼物需身处支持该功能的地区", "还需具备直播资格并年满 18 岁（韩国 19 岁）"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q29",
+      "query": "提现时最多能绑定几个国家？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["in more than 2 countries", "Withdrawal is also not available in some regions"],
+      "reference_points": ["按政策不能绑定超过 2 个国家的国家/支付方式", "部分地区也不支持提现"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q30",
+      "query": "已经用掉的 Coins 还能退款吗？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["you waive your right to request a refund", "Each recharge order can only be refunded as a whole"],
+      "reference_points": ["若在退款期内已用所购 Coins 购买礼物，即视为放弃该笔充值的退款权", "每笔充值订单只能整单退款"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q31",
+      "query": "充值的退款多久能到账？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["take up to 7 business days for the refund", "We will notify you with an inbox message"],
+      "reference_points": ["退款获批后最多需 7 个工作日退回原支付方式", "平台会通过站内消息通知你"],
+      "expected_doc_ids": ["tiktok-live/support/web_tiktok_live_faq_full.md"]
+    },
+    {
+      "id": "q32",
+      "query": "什么情况会导致 TikTok 账号被封禁？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["Repeated rule violations", "Trying to avoid enforcement"],
+      "reference_points": ["多次违规会导致账号被封禁", "试图规避执法同样可能导致封禁"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/accounts-features.md"]
+    },
+    {
+      "id": "q33",
+      "query": "多大年龄才能使用 TikTok 的变现功能？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["You must be 18 and older to use monetization features", "meet entry criteria and follow feature-specific rules"],
+      "reference_points": ["使用变现功能需年满 18 岁", "还需满足各功能的准入条件并遵守对应规则"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/accounts-features.md"]
+    },
+    {
+      "id": "q34",
+      "query": "哪些内容不会被推荐进「For You」信息流？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["such as extreme fitness or dieting", "sexual suggestiveness, sadness"],
+      "reference_points": ["TikTok 会避免持续推荐可能带来负面体验的内容", "例如极端健身/节食、性暗示或悲伤情绪等"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/fyf-standards.md"]
+    },
+    {
+      "id": "q35",
+      "query": "TikTok 允许付费政治广告吗？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["suspected paid political advertising", "Paid political advertising, whether or not it's disclosed"],
+      "reference_points": ["TikTok 不允许付费政治广告", "无论是否披露，付费政治广告都被禁止", "疑似付费政治广告会被排除出 For You 信息流"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/integrity-authenticity.md"]
+    },
+    {
+      "id": "q36",
+      "query": "未经二次创作直接搬运他人内容会被推荐吗？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["content that violates someone else's intellectual property", "Reused or unoriginal content posted without creative edits"],
+      "reference_points": ["违反他人知识产权的内容会被移除", "未经创意性编辑的搬运或重复内容不会被推荐进 FYF"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/integrity-authenticity.md"]
+    },
+    {
+      "id": "q37",
+      "query": "展示危险挑战的内容会被如何处理？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["promotes dangerous activities or challenges", "content that depicts activities likely to be imitated"],
+      "reference_points": ["不允许展示或推广危险活动与挑战", "可能被模仿并造成严重身体伤害的内容会被移除"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/mental-behavioral-health.md"]
+    },
+    {
+      "id": "q38",
+      "query": "尝试逆向工程 TikTok 的系统会违反规则吗？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["reverse-engineer TikTok’s code, systems, or algorithms", "Trying to steal personal information, hack accounts"],
+      "reference_points": ["不允许尝试逆向工程 TikTok 的代码、系统或算法", "平台安全规则也禁止窃取个人信息、入侵账号"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/privacy-security.md"]
+    },
+    {
+      "id": "q39",
+      "query": "未达到最低年龄的账号会怎样处理？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["when we believe the user is under the minimum age", "restrict their access to those features"],
+      "reference_points": ["若认为用户未达最低年龄要求，会移除其账号", "若未达到某功能的最低年龄要求，会限制其使用该功能"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/youth-safety.md"]
+    },
+    {
+      "id": "q40",
+      "query": "直播中出现不适合年轻人的内容会被怎样限制？",
+      "lang": "zh",
+      "category": "cross_lingual",
+      "evidence": ["restricted to 18 and older when they contain content", "content that falls short of our FYF standards"],
+      "reference_points": ["直播含不适合年轻人的内容或行为时会被限制为仅 18 岁以上可看", "反复发布不符合 FYF 标准内容的创作者可能被施加临时限制"],
+      "expected_doc_ids": ["tiktok-live/safety/policies-and-engagement/accounts-features.md"]
+    }
+  ]
+}

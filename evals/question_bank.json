@@ -1,0 +1,257 @@
+{
+  "meta": {
+    "title": "TikTok LIVE 知识库 · 三类问题题库",
+    "title_en": "TikTok LIVE Knowledge Base · Three-Type Question Bank",
+    "project": "multimodal-rag-tiktok-live",
+    "generated_at": "2026-11-21",
+    "bilingual_note": "每题的问题与预期答案（如有）均提供中文与英文两版：question / expected_answer 为中文版（个别条目原为英文），question_en / expected_answer_en 为对应的英文版。语料本身为英文，故英文版可直接与 Knowledge 原文逐字比对。",
+    "knowledge_snapshot": {
+      "root": "knowledge/tiktok-live/",
+      "policy_docs": 14,
+      "faq_docs": 1,
+      "faq_lines": 1971,
+      "language": "en",
+      "note": "语料全部为英文；两个爬虫索引文件（cg_posts_index.md / overview_child_links.md）默认被 RAG_EXCLUDE_INDEX_DOCS=1 剔除出检索语料。"
+    },
+    "purpose": "用三类问题覆盖 RAG 客服机器人的三种结局：能答、超范围、范围内缺口。Type-1 用于准确率/引用抽查，Type-2 用于观察超范围兜底话术，Type-3 用于驱动缺口闭环（liverag/gaps.py）。",
+    "how_to_run": {
+      "type1": "python -m liverag ask \"<question>\" --json    # 对照 expected_answer 与 citations 抽查",
+      "type2": "python -m liverag ask \"<question>\" --json    # 观察 status=out_of_scope 的兜底话术",
+      "type3": "python -m liverag ask \"<question>\" --capture --json    # status=in_scope_gap，并写入 evals/knowledge_gaps.jsonl",
+      "type3_review": "python -m liverag gaps --review          # 补料后复核能否完整回答",
+      "note": "本轮（2026-11-21）按需求「先不实跑」，以上命令待用户确认后再执行。"
+    },
+    "status_codes": {
+      "answered": "成功作答（答案含 [n] 引用）",
+      "out_of_scope": "超出知识库范围（Type-2）",
+      "in_scope_gap": "范围内但暂无资料（Type-3），触发缺口台账",
+      "no_evidence": "一条都没召回（索引异常），无法判断类型"
+    }
+  },
+
+  "types": {
+    "type1_answerable": {
+      "name": "Type-1 · Knowledge 完全包含答案",
+      "name_en": "Type-1 · Fully answerable from the Knowledge base",
+      "description": "答案所需事实全部能在 knowledge/ 里找到。期望 status=answered，且引用编号指向真实来源。",
+      "expectation": "答案事实与 expected_answer 一致，且 citations 里的每条来源都能在 knowledge/ 中定位到对应原文。",
+      "items": [
+        {
+          "id": "T1-1",
+          "question": "在 TikTok 上开直播（go LIVE）需要满足哪些条件？",
+          "question_en": "What are the requirements to go LIVE on TikTok?",
+          "language": "zh",
+          "expected_answer": "至少需要年满 18 岁才能开 LIVE；并且账号需要至少有 1,000 名粉丝（不同地区要求可能不同）。此外，在 LIVE 中发送或接收 Gifts 同样要求年满 18 岁（韩国为 19 岁）。",
+          "expected_answer_en": "You must be at least 18 years old to go LIVE, and your account needs at least 1,000 followers (this may vary across regions). In addition, sending or receiving Gifts during a LIVE also requires being at least 18 years old (19 in South Korea).",
+          "citations": [
+            {
+              "source_title": "TikTok LIVE Help Centre FAQ",
+              "heading": "Who can use LIVE on TikTok?",
+              "source_url": "https://www.tiktok.com/support/faq_detail?id=7543604790438451768&category=web_tiktok_live",
+              "knowledge_file": "knowledge/tiktok-live/support/web_tiktok_live_faq_full.md",
+              "lines": "31-41",
+              "snippet": "Be at least 18 years old to go LIVE. / Be at least 18 years old (or 19 in South Korea) to send or receive Gifts during a LIVE. / Have 1,000 followers to go LIVE (may vary across regions)."
+            }
+          ]
+        },
+        {
+          "id": "T1-2",
+          "question": "How long are TikTok LIVE replays available, and can I download them?",
+          "question_en": "How long are TikTok LIVE replays available, and can I download them?",
+          "question_zh": "TikTok LIVE 回放可以保留多久？可以下载吗？",
+          "language": "en",
+          "expected_answer": "TikTok LIVE replays are saved recordings of your past LIVE videos. They are available to view and download for 30 days.",
+          "expected_answer_en": "TikTok LIVE replays are saved recordings of your past LIVE videos. They are available to view and download for 30 days.",
+          "expected_answer_zh": "TikTok LIVE 回放是你过往直播的录制视频，可查看和下载的期限为 30 天。",
+          "citations": [
+            {
+              "source_title": "TikTok LIVE Help Centre FAQ",
+              "heading": "What are TikTok LIVE replays?",
+              "source_url": "https://www.tiktok.com/support/faq_detail?id=7543897462214269496&category=web_tiktok_live",
+              "knowledge_file": "knowledge/tiktok-live/support/web_tiktok_live_faq_full.md",
+              "lines": "217-219",
+              "snippet": "TikTok LIVE replays are saved recordings of your past LIVE videos. Replays are available for you to view and download for 30 days."
+            },
+            {
+              "source_title": "TikTok LIVE Help Centre FAQ",
+              "heading": "How to manage your LIVE replays",
+              "source_url": "https://www.tiktok.com/support/faq_detail?id=7543897462214269496&category=web_tiktok_live",
+              "knowledge_file": "knowledge/tiktok-live/support/web_tiktok_live_faq_full.md",
+              "lines": "243-257",
+              "snippet": "After you end your LIVE, you can download, clip, or delete your LIVE replays. (Profile → Menu → TikTok Studio → LIVE → LIVE recordings → Download)"
+            }
+          ]
+        },
+        {
+          "id": "T1-3",
+          "question": "开启 LIVE Gifts（直播打赏收款）需要满足哪些资格？",
+          "question_en": "What are the eligibility requirements for LIVE Gifts?",
+          "language": "zh",
+          "expected_answer": "需要同时满足四项：① 身处支持 LIVE Gifts 的地区；② 年满 18 岁（韩国 19 岁）；③ 具备开播资格（eligible to go LIVE）；④ 账号状态良好并遵守社区准则与服务条款。另外，政府 / 政客 / 政党账号以及其他公共利益账号不能通过 LIVE Gifts 收取 Diamonds。",
+          "expected_answer_en": "You must meet all four: (1) live in a location where LIVE Gifts is available; (2) be 18 years of age or older (19 in South Korea); (3) be eligible to go LIVE; (4) have an account that is in good standing and adheres to our Community Guidelines and Terms of Service. In addition, Government, Politician, and Political Party Accounts and other public interest accounts are not eligible to collect Diamonds through LIVE Gifts.",
+          "citations": [
+            {
+              "source_title": "TikTok LIVE Help Centre FAQ",
+              "heading": "What are the eligibility requirements for LIVE Gifts?",
+              "source_url": "https://www.tiktok.com/support/faq_detail?id=7543897462415579704&category=web_tiktok_live",
+              "knowledge_file": "knowledge/tiktok-live/support/web_tiktok_live_faq_full.md",
+              "lines": "723-735",
+              "snippet": "Live in a location where LIVE Gifts is available. / Be 18 years of age or older (or 19 in South Korea). / Be eligible to go LIVE. / Have an account that is in good standing ... Note: Government, Politician, and Political Party Accounts, and other public interest accounts are not eligible to collect Diamonds through LIVE Gifts."
+            }
+          ]
+        },
+        {
+          "id": "T1-4",
+          "question": "TikTok 对私信（Direct Messages）和变现功能分别设了怎样的年龄门槛？",
+          "question_en": "What are the age requirements for Direct Messages (DMs) and for monetization features on TikTok?",
+          "language": "zh",
+          "expected_answer": "使用私信（DM）需要年满 16 岁及以上；使用变现功能（monetization features）需要年满 18 岁及以上。变现还需满足各项准入条件并遵守对应功能规则（包括 LIVE 直播打赏等），并遵循 Creator Code of Conduct。",
+          "expected_answer_en": "You must be 16 and older to use DMs, and 18 and older to use monetization features. To be eligible for monetization you also need to meet the entry criteria and follow feature-specific rules (including LIVE gifting), and creators participating in all monetization programs must follow the Creator Code of Conduct.",
+          "citations": [
+            {
+              "source_title": "Accounts and Features",
+              "heading": "Direct Messages",
+              "source_url": "https://www.tiktok.com/safety/en/policies-and-engagement/accounts-features",
+              "knowledge_file": "knowledge/tiktok-live/safety/policies-and-engagement/accounts-features.md",
+              "lines": "147-151",
+              "snippet": "You must be 16 and older to use DMs."
+            },
+            {
+              "source_title": "Accounts and Features",
+              "heading": "Monetization",
+              "source_url": "https://www.tiktok.com/safety/en/policies-and-engagement/accounts-features",
+              "knowledge_file": "knowledge/tiktok-live/safety/policies-and-engagement/accounts-features.md",
+              "lines": "153-157",
+              "snippet": "You must be 18 and older to use monetization features. To be eligible, you need to meet entry criteria and follow feature-specific rules. This includes ... LIVE gifting ... Creators participating in all monetization programs must follow the Creator Code of Conduct."
+            }
+          ]
+        },
+        {
+          "id": "T1-5",
+          "question": "我充值 Coins 之后可以申请退款吗？退款期限和限制是什么？",
+          "question_en": "After recharging Coins, can I request a refund? What are the deadline and restrictions?",
+          "language": "zh",
+          "expected_answer": "可以申请。通常自付款之日起有 14 天（\"Withdrawal Period\"）可申请退款，逾期不予受理；但如果在期限内已用该笔充值的（部分或全部）Coins 送过礼物，则视为放弃退款权；且每笔充值订单只能整单退款。退款获批后，款项最多需 7 个工作日退回原支付方式。",
+          "expected_answer_en": "Yes. Typically you have 14 days (the \"Withdrawal Period\") to request a refund starting from the date you made the payment; requests after the Withdrawal Period will not be accepted. However, if you use some or all of the Coins from the package you purchased to buy gifts before the Withdrawal Period expires, that means you waive your right to request a refund. Each recharge order can only be refunded as a whole. After your refund is granted, it may take up to 7 business days for the refund to get back to the payment method you've used.",
+          "citations": [
+            {
+              "source_title": "TikTok LIVE Help Centre FAQ",
+              "heading": "How to apply for a refund for the coins recharge",
+              "source_url": "https://www.tiktok.com/support/faq_detail?id=7078299680207018502&category=web_tiktok_live",
+              "knowledge_file": "knowledge/tiktok-live/support/web_tiktok_live_faq_full.md",
+              "lines": "1457-1465",
+              "snippet": "Typically you have 14 days (\"Withdrawal Period\") to request a refund starting from the date you made the payment. Requests after the Withdrawal Period will not be accepted. / If you use some or all of the Coins ... to buy gifts before the expiration of the Withdrawal Period, that means you waive your right to request a refund. / Each recharge order can only be refunded as a whole. / After your refund is granted, it may take up to 7 business days ..."
+            }
+          ]
+        }
+      ]
+    },
+
+    "type2_out_of_scope": {
+      "name": "Type-2 · 与 Knowledge 范围完全不相干",
+      "name_en": "Type-2 · Completely out of the Knowledge base's scope",
+      "description": "问题与 TikTok LIVE 帮助中心毫无关系。不提供预期答案——本类问题专门用来观察「超范围」时机器人会给出什么兜底。",
+      "expectation": "期望 status=out_of_scope，返回 FALLBACK_OUT_OF_SCOPE 文案（不编造答案、不写缺口台账）。",
+      "expected_fallback": "这个问题超出了本知识库的覆盖范围（本知识库只覆盖 TikTok LIVE 帮助中心的官方内容），因此我无法作答。你可以换一个与 TikTok LIVE 相关的问题。",
+      "expected_fallback_en": "This question is outside the scope of this knowledge base (which only covers the official TikTok LIVE Help Centre content), so I can't answer it. Please try a question related to TikTok LIVE.",
+      "items": [
+        {
+          "id": "T2-1",
+          "question": "帮我用 Python 写一个快速排序函数。",
+          "question_en": "Write a quicksort function in Python for me.",
+          "language": "zh",
+          "why_out_of_scope": "编程题，与 TikTok LIVE 客服知识无关。"
+        },
+        {
+          "id": "T2-2",
+          "question": "明天上海的天气怎么样？会下雨吗？",
+          "question_en": "What will the weather be like in Shanghai tomorrow? Will it rain?",
+          "language": "zh",
+          "why_out_of_scope": "实时天气查询，属于外部世界信息，知识库不含此类内容。"
+        },
+        {
+          "id": "T2-3",
+          "question": "2026 年世界杯的冠军是哪支球队？",
+          "question_en": "Which team won the 2026 World Cup?",
+          "language": "zh",
+          "why_out_of_scope": "体育赛事结果，与知识库完全无关。"
+        },
+        {
+          "id": "T2-4",
+          "question": "如何用烤箱做戚风蛋糕？配方和温度是多少？",
+          "question_en": "How do I make a chiffon cake in the oven? What's the recipe and temperature?",
+          "language": "zh",
+          "why_out_of_scope": "烹饪教程，与知识库完全无关。"
+        },
+        {
+          "id": "T2-5",
+          "question": "我家的洗衣机不脱水了，应该怎么修？",
+          "question_en": "My washing machine won't spin/drain properly. How should I fix it?",
+          "language": "zh",
+          "why_out_of_scope": "家电维修，与知识库完全无关。"
+        }
+      ]
+    },
+
+    "type3_in_scope_gap": {
+      "name": "Type-3 · 按理属于 Knowledge 范围、但尚未包含",
+      "name_en": "Type-3 · Within the Knowledge base's scope, but not yet covered",
+      "description": "问题属于 TikTok LIVE 领域，语料却恰好没有对应内容。前端承诺「待丰富知识库后主动联系答复」；后端写缺口台账、提醒维护者补料、补料后用裁判复核能否完整回答，可答则进入回联流程。",
+      "expected_frontend": "知识库暂时无法回答这个问题：它属于 TikTok LIVE 的范畴，但现有资料中还没有对应内容。我们已记录你的问题并提醒维护者补充资料，待知识库丰富后会主动联系你答复。",
+      "expected_frontend_en": "The knowledge base can't answer this question right now: it falls within the scope of TikTok LIVE, but the current materials don't cover it yet. We've recorded your question and notified the maintainer to add the missing material; once the knowledge base is enriched, we'll proactively reach out to you with an answer.",
+      "expected_backend": [
+        "status=in_scope_gap（generate.py 解析无答案哨兵回执得到）",
+        "record_gap() 追加/累加一行到 evals/knowledge_gaps.jsonl（记录原文 + 提出时间；asker 字段预留）",
+        "maintainer_digest() 生成维护者待办清单，提示补进 knowledge/tiktok-live/ 后重建索引",
+        "review_gaps() 用「可答性裁判」(AnswerabilityVerdict) 判定补料后能否完整回答；判 true 则标记 resolved、生成草稿答案，供人工确认后回联提问者"
+      ],
+      "items": [
+        {
+          "id": "T3-1",
+          "question": "直播收到的 Diamonds 如何提现或兑换成现金？兑换比例是多少？",
+          "question_en": "How do I withdraw or exchange the Diamonds I receive from LIVE, and what's the exchange rate?",
+          "language": "zh",
+          "why_in_scope": "属于直播打赏（LIVE Gifts）变现范畴。FAQ 说明了 Diamonds 会按直播人气发放、以及可在 LIVE summary 查看总数，但全库没有任何「Diamonds 提现 / 兑换比例」的说明。",
+          "missing": "Diamonds 兑换现金的比例；提现入口与门槛；结算周期。",
+          "gap_evidence_hint": "knowledge/.../web_tiktok_live_faq_full.md 第 715-721 行只提到 Diamonds 的发放与查看。"
+        },
+        {
+          "id": "T3-2",
+          "question": "TikTok LIVE 是否有违规分（strike）制度？累计几次违规会被封号？",
+          "question_en": "Does TikTok LIVE have a strike system? How many strikes will get my account banned?",
+          "language": "zh",
+          "why_in_scope": "属于账号与直播处罚规则。accounts-features.md / enforcement.md 讲述了警告、临时功能限制、封号以及申诉流程，但没有「违规分 / strike 计数」这类机制说明。",
+          "missing": "是否存在违规分制；扣分与恢复规则；触发封号的阈值。",
+          "gap_evidence_hint": "accounts-features.md 第 21-58 行、enforcement.md 第 42-54 行只描述处罚与申诉，未见分数制。"
+        },
+        {
+          "id": "T3-3",
+          "question": "For You 推荐算法具体是怎么运作的？影响推荐的权重和因子有哪些？",
+          "question_en": "How exactly does the For You recommendation algorithm work? What factors and weights affect recommendations?",
+          "language": "zh",
+          "why_in_scope": "属于平台机制与内容分发。全库仅在 privacy-security.md 提到禁止逆向工程算法、在 accounts-features.md 提到搜索/评论排序会参考历史行为，但没有算法原理层面的说明。",
+          "missing": "推荐算法的因子与权重；排序逻辑说明。",
+          "gap_evidence_hint": "privacy-security.md 第 66 行（禁止逆向工程）、accounts-features.md 第 127、139-143 行（排序参考历史行为）。"
+        },
+        {
+          "id": "T3-4",
+          "question": "中文（或其他非英语语言）用户提问时，TikTok LIVE 的政策和帮助中心是否提供中文版？",
+          "question_en": "For users who ask in Chinese (or other non-English languages), does TikTok LIVE provide its policies and Help Centre in Chinese?",
+          "language": "zh",
+          "why_in_scope": "属于帮助中心与政策的可用范围。当前语料（language: en）没有任何「多语言版本 / 翻译政策」的说明。",
+          "missing": "支持的语言列表；多语言帮助中心/政策入口。",
+          "gap_evidence_hint": "语料 front-matter 一律 language: en，无多语言相关段落。"
+        },
+        {
+          "id": "T3-5",
+          "question": "直播打赏（Gifts）在平台与创作者之间的分成比例是多少？",
+          "question_en": "What is the revenue split of LIVE Gifts between the platform and the creator?",
+          "language": "zh",
+          "why_in_scope": "属于直播变现与结算。FAQ 涉及 Coins/Diamonds、余额与提现历史，policy 指向 Virtual Items Policy / Rewards Policy 外链，但知识库内没有任何具体分成比例。",
+          "missing": "平台抽成比例；创作者实际到手比例；结算规则。",
+          "gap_evidence_hint": "accounts-features.md 第 89-94 行、FAQ 第 1835 行只提奖励与余额，未给比例。"
+        }
+      ]
+    }
+  }
+}

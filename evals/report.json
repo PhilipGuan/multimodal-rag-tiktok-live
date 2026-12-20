@@ -1,0 +1,1829 @@
+{
+  "generated_at": "2026-11-21T07:54:29+00:00",
+  "golden_set": "evals/golden_set.json",
+  "golden_meta": {
+    "version": "1.0",
+    "created_at": "2026-11-21",
+    "corpus": "knowledge/",
+    "total": 40,
+    "by_category": {
+      "faq_fact": 13,
+      "policy_rule": 13,
+      "cross_lingual": 14
+    },
+    "evidence_rule": "每条 evidence 均为语料原文逐字片段，已用 Grep 逐条校验可精确命中",
+    "note": "一经冻结不得修改；任何改动都会使历史指标失去可比性"
+  },
+  "items_used": 40,
+  "evidence_coverage": {
+    "total": 75,
+    "found": 75,
+    "coverage": 1.0,
+    "missing": []
+  },
+  "systems": [
+    {
+      "mode": "vector",
+      "metrics": {
+        "recall@5": 0.975,
+        "MRR@10": 0.8071,
+        "items": 40
+      },
+      "by_category": {
+        "cross_lingual": {
+          "items": 14,
+          "recall@5": 0.9286,
+          "MRR@5": 0.8274
+        },
+        "faq_fact": {
+          "items": 13,
+          "recall@5": 1.0,
+          "MRR@5": 0.7846
+        },
+        "policy_rule": {
+          "items": 13,
+          "recall@5": 1.0,
+          "MRR@5": 0.8077
+        }
+      },
+      "by_lang": {
+        "en": {
+          "items": 26,
+          "recall@5": 1.0,
+          "MRR@5": 0.7962
+        },
+        "zh": {
+          "items": 14,
+          "recall@5": 0.9286,
+          "MRR@5": 0.8274
+        }
+      },
+      "items": [
+        {
+          "id": "q01",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How many followers do I need to go LIVE on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q02",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What age must I be to send or receive Gifts during a LIVE?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q03",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How long are TikTok LIVE replays available?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q04",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How many keywords can I block in my LIVE chat?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q05",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What are the size limits for a Creator Chat Room?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q06",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How long do I have to keep my Fan Club status active?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q07",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How many LIVE Communities can I subscribe to in the app?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q08",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What are the age requirements for LIVE subscription?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q09",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How much U.S. tax is withheld on rewards for non-U.S. creators?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q10",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "When is Form 1042-S issued, and can delivery be delayed?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q11",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "Which tax form should U.S. citizens complete, and which should non-U.S. creators complete?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q12",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What is the minimum age to purchase Coins on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 5,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q13",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How can a viewer opt out of the Gift Gallery ranking?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q14",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "What is the minimum age to have a TikTok account?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q15",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "How old do I need to be to use Direct Messages (DMs) on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q16",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "At what age can my videos appear in the For You feed?",
+          "hit_in_topk": true,
+          "first_rank": 4,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q17",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "How many core principles guide TikTok's Community Guidelines?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q18",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "What happens to rule-breaking content allowed under public interest exceptions?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q19",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "What kind of content is excluded from the For You feed?",
+          "hit_in_topk": true,
+          "first_rank": 4,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q20",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow misinformation?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q21",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Do I have to label AI-generated content on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q22",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow content that promotes suicide or self-harm?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q23",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow sharing personal information?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q24",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow trading regulated or high-risk goods and services?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q25",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow hate speech?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q26",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow animal abuse content?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q27",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "使用 Coins 和礼物需要多大年龄？",
+          "hit_in_topk": true,
+          "first_rank": 4,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q28",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "开通 LIVE 礼物需要满足哪些条件？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q29",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "提现时最多能绑定几个国家？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q30",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "已经用掉的 Coins 还能退款吗？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q31",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "充值的退款多久能到账？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q32",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "什么情况会导致 TikTok 账号被封禁？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q33",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "多大年龄才能使用 TikTok 的变现功能？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q34",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "哪些内容不会被推荐进「For You」信息流？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q35",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "TikTok 允许付费政治广告吗？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q36",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "未经二次创作直接搬运他人内容会被推荐吗？",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q37",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "展示危险挑战的内容会被如何处理？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q38",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "尝试逆向工程 TikTok 的系统会违反规则吗？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q39",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "未达到最低年龄的账号会怎样处理？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q40",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "直播中出现不适合年轻人的内容会被怎样限制？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "bm25",
+      "metrics": {
+        "recall@5": 0.65,
+        "MRR@10": 0.4927,
+        "items": 40
+      },
+      "by_category": {
+        "cross_lingual": {
+          "items": 14,
+          "recall@5": 0.1429,
+          "MRR@5": 0.0595
+        },
+        "faq_fact": {
+          "items": 13,
+          "recall@5": 0.9231,
+          "MRR@5": 0.7917
+        },
+        "policy_rule": {
+          "items": 13,
+          "recall@5": 0.9231,
+          "MRR@5": 0.6603
+        }
+      },
+      "by_lang": {
+        "en": {
+          "items": 26,
+          "recall@5": 0.9231,
+          "MRR@5": 0.726
+        },
+        "zh": {
+          "items": 14,
+          "recall@5": 0.1429,
+          "MRR@5": 0.0595
+        }
+      },
+      "items": [
+        {
+          "id": "q01",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How many followers do I need to go LIVE on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q02",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What age must I be to send or receive Gifts during a LIVE?",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q03",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How long are TikTok LIVE replays available?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q04",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How many keywords can I block in my LIVE chat?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q05",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What are the size limits for a Creator Chat Room?",
+          "hit_in_topk": false,
+          "first_rank": 8,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 8）"
+          ]
+        },
+        {
+          "id": "q06",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How long do I have to keep my Fan Club status active?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q07",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How many LIVE Communities can I subscribe to in the app?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q08",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What are the age requirements for LIVE subscription?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q09",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How much U.S. tax is withheld on rewards for non-U.S. creators?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q10",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "When is Form 1042-S issued, and can delivery be delayed?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q11",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "Which tax form should U.S. citizens complete, and which should non-U.S. creators complete?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q12",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What is the minimum age to purchase Coins on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q13",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How can a viewer opt out of the Gift Gallery ranking?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q14",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "What is the minimum age to have a TikTok account?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q15",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "How old do I need to be to use Direct Messages (DMs) on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q16",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "At what age can my videos appear in the For You feed?",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q17",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "How many core principles guide TikTok's Community Guidelines?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q18",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "What happens to rule-breaking content allowed under public interest exceptions?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q19",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "What kind of content is excluded from the For You feed?",
+          "hit_in_topk": false,
+          "first_rank": 6,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 6）"
+          ]
+        },
+        {
+          "id": "q20",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow misinformation?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q21",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Do I have to label AI-generated content on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q22",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow content that promotes suicide or self-harm?",
+          "hit_in_topk": true,
+          "first_rank": 4,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q23",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow sharing personal information?",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q24",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow trading regulated or high-risk goods and services?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q25",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow hate speech?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q26",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow animal abuse content?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q27",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "使用 Coins 和礼物需要多大年龄？",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q28",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "开通 LIVE 礼物需要满足哪些条件？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q29",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "提现时最多能绑定几个国家？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q30",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "已经用掉的 Coins 还能退款吗？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q31",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "充值的退款多久能到账？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q32",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "什么情况会导致 TikTok 账号被封禁？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q33",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "多大年龄才能使用 TikTok 的变现功能？",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q34",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "哪些内容不会被推荐进「For You」信息流？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q35",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "TikTok 允许付费政治广告吗？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q36",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "未经二次创作直接搬运他人内容会被推荐吗？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q37",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "展示危险挑战的内容会被如何处理？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q38",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "尝试逆向工程 TikTok 的系统会违反规则吗？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q39",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "未达到最低年龄的账号会怎样处理？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q40",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "直播中出现不适合年轻人的内容会被怎样限制？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "metrics": {
+        "recall@5": 0.95,
+        "MRR@10": 0.8063,
+        "items": 40
+      },
+      "by_category": {
+        "cross_lingual": {
+          "items": 14,
+          "recall@5": 0.8571,
+          "MRR@5": 0.7381
+        },
+        "faq_fact": {
+          "items": 13,
+          "recall@5": 1.0,
+          "MRR@5": 0.8269
+        },
+        "policy_rule": {
+          "items": 13,
+          "recall@5": 1.0,
+          "MRR@5": 0.859
+        }
+      },
+      "by_lang": {
+        "en": {
+          "items": 26,
+          "recall@5": 1.0,
+          "MRR@5": 0.8429
+        },
+        "zh": {
+          "items": 14,
+          "recall@5": 0.8571,
+          "MRR@5": 0.7381
+        }
+      },
+      "items": [
+        {
+          "id": "q01",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How many followers do I need to go LIVE on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q02",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What age must I be to send or receive Gifts during a LIVE?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q03",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How long are TikTok LIVE replays available?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q04",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How many keywords can I block in my LIVE chat?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q05",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What are the size limits for a Creator Chat Room?",
+          "hit_in_topk": true,
+          "first_rank": 4,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q06",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How long do I have to keep my Fan Club status active?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q07",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How many LIVE Communities can I subscribe to in the app?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q08",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What are the age requirements for LIVE subscription?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q09",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How much U.S. tax is withheld on rewards for non-U.S. creators?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q10",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "When is Form 1042-S issued, and can delivery be delayed?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q11",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "Which tax form should U.S. citizens complete, and which should non-U.S. creators complete?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q12",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "What is the minimum age to purchase Coins on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q13",
+          "category": "faq_fact",
+          "lang": "en",
+          "query": "How can a viewer opt out of the Gift Gallery ranking?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q14",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "What is the minimum age to have a TikTok account?",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q15",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "How old do I need to be to use Direct Messages (DMs) on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q16",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "At what age can my videos appear in the For You feed?",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q17",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "How many core principles guide TikTok's Community Guidelines?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q18",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "What happens to rule-breaking content allowed under public interest exceptions?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q19",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "What kind of content is excluded from the For You feed?",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q20",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow misinformation?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q21",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Do I have to label AI-generated content on TikTok?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q22",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow content that promotes suicide or self-harm?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q23",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow sharing personal information?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q24",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow trading regulated or high-risk goods and services?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q25",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow hate speech?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q26",
+          "category": "policy_rule",
+          "lang": "en",
+          "query": "Does TikTok allow animal abuse content?",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q27",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "使用 Coins 和礼物需要多大年龄？",
+          "hit_in_topk": true,
+          "first_rank": 2,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q28",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "开通 LIVE 礼物需要满足哪些条件？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q29",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "提现时最多能绑定几个国家？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q30",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "已经用掉的 Coins 还能退款吗？",
+          "hit_in_topk": false,
+          "first_rank": 6,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 6）"
+          ]
+        },
+        {
+          "id": "q31",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "充值的退款多久能到账？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q32",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "什么情况会导致 TikTok 账号被封禁？",
+          "hit_in_topk": false,
+          "first_rank": null,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 未命中（首次命中名次 None）"
+          ]
+        },
+        {
+          "id": "q33",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "多大年龄才能使用 TikTok 的变现功能？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q34",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "哪些内容不会被推荐进「For You」信息流？",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q35",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "TikTok 允许付费政治广告吗？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q36",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "未经二次创作直接搬运他人内容会被推荐吗？",
+          "hit_in_topk": true,
+          "first_rank": 3,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q37",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "展示危险挑战的内容会被如何处理？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q38",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "尝试逆向工程 TikTok 的系统会违反规则吗？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q39",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "未达到最低年龄的账号会怎样处理？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        },
+        {
+          "id": "q40",
+          "category": "cross_lingual",
+          "lang": "zh",
+          "query": "直播中出现不适合年轻人的内容会被怎样限制？",
+          "hit_in_topk": true,
+          "first_rank": 1,
+          "faithful": null,
+          "citation_ok": null,
+          "answer": "",
+          "notes": [
+            "recall@5 命中"
+          ]
+        }
+      ]
+    }
+  ],
+  "rerank_decision": {
+    "triggered": false,
+    "criterion": "recall@5 < 0.85 或 MRR@10 < 0.7",
+    "detail": "recall@5=0.95（<0.85 触发） / MRR@10=0.8063（<0.7 触发）",
+    "decision": "不实施 E4：基已达线"
+  }
+}
